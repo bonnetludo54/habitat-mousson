@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mousson Habitat – Livret de missions (1re Bac Pro Vente)</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f1f4fa;--pg:#fff;--tx:#1d2433;--mu:#667089;--ac:#c2512f;--nv:#1f2a44;--bd:#dde2ee;--ok:#2f7d4f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11141e;--pg:#1b2030;--tx:#e8ebf5;--mu:#9aa3b9;--ac:#ef8763;--nv:#2a3556;--bd:#2b3248;--ok:#6cc08f}}
+:root[data-theme="dark"]{--bg:#11141e;--pg:#1b2030;--tx:#e8ebf5;--mu:#9aa3b9;--ac:#ef8763;--nv:#2a3556;--bd:#2b3248;--ok:#6cc08f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.2;margin:0 0 .4em}h2{font-size:1.5rem}h3{font-size:1.1rem;margin:20px 0 4px}
+.top{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--nv);color:#fff}.top .logo{width:40px;height:40px}
+.tt{font:600 18px Georgia,serif;flex:1}.tt small{display:block;font:12px system-ui,sans-serif;opacity:.75;font-weight:400}
+.pbar{width:130px;font-size:12px;text-align:right}.pr{height:6px;border-radius:3px;background:#ffffff33;margin-top:4px;overflow:hidden}.pr i{display:block;height:100%;width:0;background:#7ee0a0;transition:width .4s}
+.wrap{max-width:900px;margin:0 auto;padding:14px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:4px 0 12px}
+nav button{flex:0 0 auto;min-width:36px;border:1px solid var(--bd);background:var(--pg);color:var(--tx);border-radius:20px;padding:6px 12px;font:13px system-ui,sans-serif;cursor:pointer}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}nav button.done{border-color:var(--ok)}nav button.done::after{content:' ✓';color:var(--ok)}nav button.on.done::after{color:#fff}
+.page{background:var(--pg);border:1px solid var(--bd);border-radius:14px;padding:24px 22px;box-shadow:0 6px 24px #1f2a4414}
+.hero{display:flex;gap:18px;align-items:center;background:linear-gradient(135deg,#1f2a44,#3b2d63 60%,#c2512f);color:#fff;border-radius:12px;padding:22px;margin:-4px -4px 16px}
+.hero .logo{width:84px;height:84px;flex:0 0 auto;filter:drop-shadow(0 4px 8px #0006)}.hero h1{font-size:2.1rem;margin:4px 0}.hero p{margin:0;opacity:.92}
+@media(max-width:520px){.hero{flex-direction:column;text-align:center}}
+.tag{display:inline-block;font:12px system-ui,sans-serif;background:#ffffff26;color:#fff;border-radius:20px;padding:2px 10px}
+.ctx{background:var(--bg);border-left:4px solid var(--ac);padding:12px 16px;border-radius:6px;margin:14px 0}
+.card{border:1px solid var(--bd);border-radius:10px;padding:12px 14px;margin:14px 0}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px;margin:8px 0 16px;font-size:14px}
+.kc{display:inline-block;color:#fff;font:600 11px system-ui,sans-serif;border-radius:6px;padding:2px 8px;margin-right:6px}
+.k1{background:#3b82a0}.k2{background:#7a5fb0}.k3{background:#c0702e}.k4{background:#b23a5b}.k5{background:#2f7d4f}.k6{background:#8a7a1c}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:10px 0}
+.mcard{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--pg);color:var(--tx);border:1px solid var(--bd);border-radius:12px;padding:14px;cursor:pointer;font:inherit;transition:transform .15s,box-shadow .15s}
+.mcard:hover{transform:translateY(-3px);box-shadow:0 8px 20px #1f2a4422}.mcard.ok{border-color:var(--ok)}.mcard small{color:var(--mu)}
+.num{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ac);color:#fff;font:700 16px Georgia,serif;flex:0 0 auto}
+.mh{display:flex;gap:14px;align-items:center;margin-bottom:10px}.mh h2{margin:4px 0 0}
+.act{border:1px solid var(--bd);border-radius:12px;padding:4px 16px 12px;margin:16px 0;background:var(--bg)}.act h3{margin:12px 0 2px}
+.q{margin:14px 0}.q b{display:block;margin-bottom:6px;font-weight:600}
+table{border-collapse:collapse;width:100%;font:14px system-ui,sans-serif}td,th{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}.sc{overflow-x:auto}
+textarea,input,select{width:100%;font:15px/1.45 system-ui,sans-serif;background:var(--pg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:9px}select{background:var(--bg)}
+textarea{min-height:96px;resize:vertical}textarea:focus,input:focus{outline:2px solid var(--ac);outline-offset:1px}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;font:13px system-ui,sans-serif;color:var(--mu)}
+.btn{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:9px 18px;font:600 14px system-ui,sans-serif;cursor:pointer}.btn.g{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.warn{background:#c9a22722;border:1px solid #c9a227;border-radius:8px;padding:8px 12px;font:14px system-ui,sans-serif;margin-bottom:10px}
+.st{font:12px system-ui,sans-serif;color:var(--mu)}
+.stu{border:1px solid var(--bd);border-radius:10px;margin:10px 0;padding:10px;background:var(--pg)}.stu summary{cursor:pointer;font:15px system-ui,sans-serif}
+.ans{background:var(--bg);border-radius:6px;padding:6px 10px;margin:4px 0 10px;white-space:pre-wrap;font:14px system-ui,sans-serif}
+.gr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 12px}@media(max-width:560px){.gr{grid-template-columns:1fr}}
+.res{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:8px 14px;margin:14px 0;font:14px/1.5 system-ui,sans-serif}.res summary{cursor:pointer;font-weight:600;color:var(--ac)}.res ul{margin:6px 0;padding-left:20px}.res h4,.page h4{margin:12px 0 2px;font:600 15px system-ui,sans-serif}
+.chip{display:inline-block;font:11px system-ui,sans-serif;border-radius:10px;padding:1px 8px;margin:2px;background:var(--bd);color:var(--tx)}
+.l0{background:#c0392b!important;color:#fff!important}.l1{background:#e67e22!important;color:#fff!important}.l2{background:#9fdcaa!important;color:#10321b!important}.l3{background:#1e7a3c!important;color:#fff!important}
+@media print{nav,.foot,.btn,.top{display:none}}
+</style></head><body><header class="top"><span id="lg"></span><div class="tt">Mousson Habitat<small>Livret de missions · Bloc 1 Conseiller et vendre</small></div><div class="pbar"><span id="pt"></span><div class="pr"><i id="pf"></i></div></div></header><div class="wrap"><div id="warn"></div><nav id="nav"></nav><div id="pg"></div></div>
+<script>
+const SC=`<div class="sc"><table><tr><th>Bien</th><th>Descriptif</th><th>Prix</th></tr>
+<tr><td>A</td><td>Maison 5 pièces, 110 m², jardin 400 m², quartier résidentiel, DPE D, garage</td><td>245 000 €</td></tr>
+<tr><td>B</td><td>Appartement T3, 68 m², 2e étage avec ascenseur, centre-ville, balcon, DPE C, charges 120 €/mois</td><td>129 000 €</td></tr>
+<tr><td>C</td><td>T2 de 42 m² loué (loyer 520 €/mois), DPE E, idéal investissement</td><td>78 000 €</td></tr></table></div>`;
+const CTX=`Tu es conseiller·ère commercial·e stagiaire à l’agence <b>Mousson Habitat</b> (agence fictive), à Pont-à-Mousson, entre Nancy et Metz. Ton responsable commercial est <b>Monsieur Bonnet</b>. L’agence veut développer ses ventes auprès de jeunes actifs qui travaillent à Nancy ou Metz.`;
+const a=(t,k,...q)=>({t,k,q}),m=(id,t,ctx,...A)=>({id,t,ctx,A});
+const KS={K1:'S’informer et veiller',K2:'Préparer la vente',K3:'Accueillir et identifier les besoins',K4:'Argumenter et traiter les objections',K5:'Négocier, conclure et prendre congé',K6:'Communiquer en omnicanal'};
+const LV=['Très insuffisant','Insuffisant','Satisfaisant','Très satisfaisant'];
+const VT=`<div class="sc"><table><tr><th>Ventes récentes (fictives)</th><th>Surface</th><th>Prix</th><th>DPE</th></tr><tr><td>Maison, quartier voisin</td><td>105 m²</td><td>232 000 €</td><td>D</td></tr><tr><td>Maison</td><td>120 m²</td><td>268 000 €</td><td>C</td></tr><tr><td>Maison</td><td>98 m²</td><td>205 000 €</td><td>E</td></tr><tr><td>Appartement T3</td><td>70 m²</td><td>118 000 €</td><td>D</td></tr><tr><td>Appartement T3</td><td>65 m²</td><td>124 000 €</td><td>C</td></tr></table></div>`;
+const M=[
+m('m1','Mission 1 – Étudier le marché et la zone de chalandise',CTX+`<br><br>Monsieur Bonnet prépare le plan d’action de l’agence et te demande une étude argumentée. Biens du portefeuille :`+SC+`Ventes récentes comparables :`+VT,
+a('Étude de zone','K1','Mène une recherche sourcée : 5 atouts et 3 freins de Pont-à-Mousson pour un acquéreur qui travaille à Nancy ou Metz. Cite tes sources et leur date.','Classe ces atouts et ces freins par importance pour deux profils opposés (famille avec enfants, investisseur). Justifie ton classement.'),
+a('Analyse de la concurrence','K1','Construis un tableau comparatif de 3 concurrents sur 5 critères (services, honoraires, délais, avis clients, présence digitale). Où se trouve l’opportunité pour Mousson Habitat ?','Rédige la proposition de valeur de l’agence en 2 phrases, avec 3 arguments de différenciation que tu peux prouver.'),
+a('Analyse des prix','K1','Calcule le prix au m² moyen des maisons et des appartements vendus. Compare avec les biens A et B : les prix demandés sont-ils cohérents ? Justifie avec le DPE et les équipements.','Quelles informations manquent pour estimer un bien avec rigueur ? Comment les obtiens-tu ?')),
+m('m2','Mission 2 – Maîtriser l’offre et ses chiffres','M. Lemoine, investisseur, hésite entre le bien C et un placement alternatif. Monsieur Bonnet te demande de préparer un argumentaire chiffré sur les trois biens.',
+a('Fiches produits','K2','Réalise un tableau pour A, B et C : points forts, points faibles, clientèle visée, objection la plus probable et ta réponse.'),
+a('Calculs d’investissement','K2','Bien C : calcule la rentabilité brute, puis la rentabilité nette (taxe foncière 900 €/an, charges non récupérables 480 €/an, gestion 7 % des loyers encaissés, 1 mois de vacance locative par an). Que conclus-tu pour M. Lemoine ?','Quels risques de l’investissement locatif dois-tu mentionner pour rester honnête ?'),
+a('Diagnostics et réglementation','K2','La maison A date de 1975. Quels diagnostics sont obligatoires, qui les finance et à quel moment doivent-ils être fournis ? Pourquoi le DPE influence-t-il la négociation ?')),
+m('m3','Mission 3 – Préparer la vente et organiser son activité','Samedi : tu dois enchaîner les visites et l’estimation d’un bien. Tu dois aussi préparer la communication autour du bien B.',
+a('Le dossier de visite','K2','Constitue le dossier de visite du bien B et classe les pièces dans l’ordre de présentation au client. Justifie cet ordre.'),
+a('Annonce et communication','K6','Rédige 2 versions de l’annonce du bien B pour deux cibles (jeune couple, retraité), avec les mentions obligatoires. Explique tes choix.','Propose un plan de communication sur 2 semaines (canaux, fréquence, contenus, indicateurs de suivi).'),
+a('Planning sous contrainte','K2','Planifie le samedi : visite du B à 10 h (45 min), visite du A à 11 h 30 (15 min de route), estimation à 14 h, rappel de 3 prospects. À 9 h, un client demande de décaler son rendez-vous. Montre ton planning et comment tu réorganises.')),
+m('m4','Mission 4 – Gérer plusieurs contacts à distance','Lundi 9 h : M. Lemoine, pressé, appelle et pose des questions techniques dont tu ignores une réponse. Un message des Garnier arrive par le site. Un propriétaire téléphone aussi pour faire estimer sa maison.',
+a('Appel difficile','K6','Écris le dialogue complet avec M. Lemoine. Montre comment tu gères ce que tu ne sais pas et comment tu obtiens un rendez-vous.'),
+a('Écrits professionnels','K6','Rédige 2 e-mails : réponse aux Garnier avec 2 biens proposés, puis relance de M. Lemoine après l’appel. Justifie le ton de chacun.'),
+a('Qualification','K3','Crée une fiche prospect pour un acquéreur et une autre pour un vendeur. Quelles différences ? Comment classes-tu les contacts (chaud, tiède, froid) et dans quel ordre les rappelles-tu ?')),
+m('m5','Mission 5 – Accueillir et découvrir des besoins contradictoires',`<b>Les Garnier</b> : Léa (32 ans, infirmière à Metz), Tom (34 ans, technicien à Nancy), un enfant de 3 ans et un second attendu. Budget 250 000 €, apport 30 000 €. Tom veut une maison avec garage et grand jardin. Léa veut rester à moins de 20 minutes de Metz et de la crèche. Ils entrent dans l’agence.`,
+a('Scène d’accueil','K3','Écris la scène d’accueil et d’ouverture de l’entretien (paroles, attitude, ton). Puis analyse ce qui rend ton accueil professionnel.'),
+a('Guide d’entretien','K3','Rédige un guide de 10 questions organisé en entonnoir (situation, projet, critères, motivations SONCASE, financement). Explique l’intérêt de l’ordre choisi.'),
+a('Conciliation des priorités','K3','Tom et Léa ont des priorités contradictoires. Reformule en les conciliant puis classe leurs critères (indispensables, souhaités, négociables). Quel bien proposes-tu et pourquoi ?')),
+m('m6','Mission 6 – Argumenter face à des objections multiples','Visite de la maison A (245 000 €). Tom : « C’est cher et le DPE est D. » Léa : « Une maison plus grande est à 25 minutes, moins chère. » Tom : « Le jardin est petit et les taux vont baisser, on attend. »',
+a('Argumentaire CAP et CAB','K4','Rédige 5 arguments CAP : 3 pour Léa, 2 pour Tom, chacun relié à une motivation SONCASE.','Transforme 3 de ces arguments en CAB personnalisés : le bénéfice doit répondre à ce que le client a dit en découverte. Explique la différence entre un avantage et un bénéfice.','Pour quel client et dans quelle situation choisis-tu CAP plutôt que CAB, et inversement ? Justifie.'),
+a('Objections','K4','Traite 4 objections (prix, DPE, concurrence, « on attend que les taux baissent ») avec la méthode ÉRRV. Écris les phrases exactes que tu prononces.'),
+a('Désaccord et conclusion','K4','Tom hésite, Léa est prête : comment gères-tu le désaccord sans prendre parti ? Écris un échange de 8 lignes.','Analyse ton argumentation : quel risque de dénigrement ou de promesse non tenue as-tu évité ?')),
+m('m7','Mission 7 – Négocier, financer et conclure','Deux offres arrivent sur la maison A : les Garnier à 235 000 € (sous condition d’obtention du prêt) et un autre acquéreur à 242 000 € sans condition suspensive de prêt. Le vendeur te demande ton avis.',
+a('Deux offres','K5','Présente les deux offres au vendeur de façon objective (avantages, risques), puis rédige ton conseil et ton compte rendu à Monsieur Bonnet.'),
+a('Financement','K5','Calcule la mensualité des Garnier avec la formule (capital 205 000 €, 25 ans) à 3,5 % puis à 4,2 %. Ajoute 30 €/mois d’assurance et compare le taux d’endettement (revenus 5 200 €/mois). Que leur conseilles-tu ?','Calcule le coût total du crédit à 3,5 %.'),
+a('Conclure et rendre compte','K6','Rédige l’e-mail de confirmation aux Garnier, puis la note de synthèse pour Monsieur Bonnet (faits, chiffres, étapes restantes, risques).')),
+m('m8','Mission 8 – Éthique, réclamation et bilan','Le vendeur de la maison A te demande de taire une infiltration d’eau dans la cave et menace de retirer son mandat. Plus tard, les Garnier contestent le montant des honoraires.',
+a('Dilemme éthique','K5','Analyse les risques juridiques et commerciaux. Écris l’échange avec le vendeur (6 lignes) et la note à Monsieur Bonnet.'),
+a('Traitement de la réclamation','K5','Rédige ta réponse aux Garnier : écoute, reformulation, solutions proposées, suivi, préservation de la relation.'),
+a('Veille et bilan','K1','Présente 3 évolutions (marché, réglementation, numérique) et un plan d’action pour ta prospection.','Bilan K1 à K6 : pour chaque compétence, un point fort prouvé par une situation, un progrès et une action concrète.'))
+];
+const R={
+m1:`<h4>Trouver et fiabiliser l’information</h4><ul><li><b>Le territoire</b> : site de la mairie, INSEE (population, revenus), offices de tourisme, cartes de transports (gare, A31).</li><li><b>Les prix</b> : base DVF (ventes réellement conclues, sur data.gouv.fr), baromètres des notaires, annonces des portails (SeLoger, Leboncoin, Bien’ici).</li><li><b>Fiabilité</b> : qui a écrit ? quelle date ? recoupe avec une 2e source.</li></ul><h4>Grille de comparaison de la concurrence</h4><ul><li>Services proposés (visite virtuelle, estimation, home staging…)</li><li>Honoraires et conditions</li><li>Avis clients et présence sur Internet et les réseaux</li></ul><h4>Profils d’acquéreurs</h4><p>Pour chaque profil : âge, situation, budget, besoin principal, bien adapté.</p>`,
+m2:`<h4>Fiche produit</h4><p>Pour chaque point : <b>caractéristique</b> (surface, étage…) puis <b>ce que cela apporte</b> au client. Pense aussi aux points faibles : un vendeur honnête les connaît.</p><h4>Formules</h4><ul><li>Prix au m² = prix ÷ surface</li><li>Rentabilité brute (%) = loyers annuels ÷ prix d’achat × 100</li><li>Rentabilité nette (%) = (loyers encaissés − taxe foncière − charges − frais de gestion) ÷ prix × 100</li></ul><h4>Les diagnostics</h4><ul><li><b>DPE</b> (classes A à G) : consommation d’énergie du logement. Les logements les plus énergivores (F et G) sont progressivement interdits à la location : vérifie la règle en vigueur.</li><li>Autres diagnostics selon le bien : amiante, plomb, électricité, gaz, termites, risques, assainissement, mesurage loi Carrez en copropriété.</li></ul>`,
+m3:`<h4>Dossier de visite (checklist)</h4><ul><li>Fiche descriptive, plan, photos, prix et honoraires</li><li>Diagnostics, taxe foncière, charges</li><li>En copropriété : règlement, procès-verbaux d’assemblée générale, montant des charges</li></ul><h4>Rédiger une annonce</h4><ul><li><b>Titre</b> : type de bien + lieu + atout</li><li>Un descriptif clair, des faits plutôt que des adjectifs</li><li>Le prix, le DPE et les honoraires doivent figurer</li><li>Photos nettes et lumineuses</li></ul><h4>Réseaux sociaux</h4><p>Message court, une belle photo, un appel à l’action (« Contactez-nous »).</p><h4>S’organiser</h4><p>Agenda partagé : prévois le temps de trajet et une marge entre deux visites. Le CRM est le fichier où l’on enregistre prospects, rendez-vous et relances.</p>`,
+m4:`<h4>Le téléphone</h4><ol><li>Décrocher avant la 4e sonnerie, sourire dans la voix</li><li>« Mousson Habitat, [prénom], bonjour »</li><li>Demander le nom et l’objet de l’appel, noter</li><li>Poser des questions, reformuler</li><li>Proposer 2 créneaux, répéter le rendez-vous, remercier</li></ol><h4>L’e-mail professionnel</h4><ul><li>Objet précis, formule d’appel, réponse à la question posée, proposition de rendez-vous, signature complète</li><li>Réponse dans les 24 h, orthographe relue</li></ul><h4>Fiche prospect</h4><p>Coordonnées, projet (résidence, investissement), budget, financement (apport, accord de principe), délai, critères, origine du contact, date de relance. Les données personnelles doivent être protégées (RGPD).</p>`,
+m5:`<h4>L’accueil</h4><p>Lever les yeux, sourire, se lever, saluer, se présenter, ouvrir avec une question ouverte (« Qu’est-ce qui vous amène ? »).</p><h4>Les types de questions</h4><ul><li><b>Ouvertes</b> : pourquoi, comment, quoi (le client développe)</li><li><b>Fermées</b> : réponse oui ou non (pour valider)</li><li><b>À choix</b> : « maison ou appartement ? »</li></ul><h4>SONCASE : les motivations</h4><p><b>S</b>écurité · <b>O</b>rgueil · <b>N</b>ouveauté · <b>C</b>onfort · <b>A</b>rgent · <b>S</b>ympathie · <b>E</b>nvironnement (écologie)</p><p>Le <b>E</b> concerne le client sensible à l’impact écologique de son logement : DPE, isolation, mode de chauffage, énergies renouvelables, proximité des transports en commun. Pense à ces critères en découverte.</p><h4>Reformuler</h4><p>« Si je vous ai bien compris… » : cela montre que tu écoutes et évite les malentendus. Aborde le budget avec tact : apport, accord de principe, délai.</p>`,
+m6:`<h4>La méthode CAP</h4><ul><li><b>C</b>aractéristique : ce qu’est le produit (« jardin de 400 m² »)</li><li><b>A</b>vantage : ce que cela apporte au client (« vos enfants peuvent jouer en sécurité »)</li><li><b>P</b>reuve : ce qui le démontre (plan, document, visite, chiffre)</li></ul><h4>La méthode CAB</h4><ul><li><b>C</b>aractéristique : un fait objectif sur le bien (« jardin clos de 400 m² »)</li><li><b>A</b>vantage : ce que cette caractéristique permet, comparée à une autre solution (« les enfants jouent sans quitter la maison »)</li><li><b>B</b>énéfice : ce que le client en retire <i>personnellement</i>, en lien avec ce qu’il a dit en découverte (« vous les surveillez depuis la cuisine et vous gagnez du temps le week-end »)</li></ul><p>Le bénéfice se formule avec « vous » et répond à une motivation (SONCASE). <b>CAP</b> sert à prouver, <b>CAB</b> sert à personnaliser : on peut les combiner (CAB + preuve).</p><h4>Traiter une objection : ÉRRV</h4><ol><li><b>Écouter</b> sans interrompre</li><li><b>Reformuler</b> pour montrer que tu as compris</li><li><b>Répondre</b> avec des faits et des preuves</li><li><b>Vérifier</b> que la réponse convient</li></ol><p>Ne critique jamais la concurrence : compare des faits.</p><h4>Les signaux d’achat</h4><p>Le client se projette (« ici, on mettrait… »), pose des questions pratiques (travaux, charges, date de libération), revient sur un détail, parle de financement.</p>`,
+m7:`<h4>Négocier</h4><ul><li>Connaître la marge fixée dans le mandat et le prix minimum accepté</li><li>Proposer des contreparties (délai, mobilier, petits travaux) avant de baisser le prix</li><li>Transmettre toute offre au vendeur : la décision lui appartient</li></ul><h4>Les étapes après l’accord</h4><ol><li>Offre d’achat écrite</li><li>Compromis ou promesse de vente (délai de rétractation de 10 jours pour l’acquéreur)</li><li>Obtention du prêt (condition suspensive)</li><li>Acte authentique chez le notaire</li></ol><h4>Calculs</h4><ul><li>Montant emprunté = prix − apport</li><li>Mensualité = C × t ÷ (1 − (1 + t)^−n), avec C le capital, t le taux annuel ÷ 12 et n le nombre de mois. Vérifie avec un simulateur.</li><li>Coût du crédit = mensualités × n − capital (hors assurance)</li><li>Taux d’endettement = charges de crédit mensuelles ÷ revenus mensuels × 100 (repère : 35 % maximum)</li><li>Frais de notaire : environ 7 à 8 % du prix dans l’ancien</li></ul><h4>Conclure et prendre congé</h4><p>Remercier, rappeler la prochaine étape, donner ses coordonnées. E-mail du soir : objet, remerciements, récapitulatif (bien, prix, étapes), contact.</p>`,
+m8:`<h4>Déontologie</h4><ul><li>L’agent immobilier a un devoir de conseil, d’information et de loyauté envers ses clients, acheteur comme vendeur.</li><li>Cacher à l’acheteur une information déterminante (réticence dolosive) peut annuler la vente et engager ta responsabilité.</li><li>La bonne démarche : informer Monsieur Bonnet, demander au vendeur de déclarer le défaut, le mentionner dans le dossier de vente.</li></ul><h4>Faire de la veille</h4><p>Suis les taux (Banque de France, courtiers), les chiffres des notaires, la réglementation (DPE, aides à la rénovation), la presse locale. Note la date et la source de chaque information.</p><h4>Ton bilan</h4><p>Un point fort appuyé sur une situation vécue + un progrès précis avec une action concrète pour y arriver.</p>`};
+const S={a:{},nom:'',cl:''},E={};let P=0,db,uid=null,isP=false,tm,live={};
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const qs=m=>m.A.flatMap((a,i)=>a.q.map((q,j)=>[m.id+i+j,q,a,i]));
+function done(i){return qs(M[i]).every(x=>(S.a[x[0]]||'').trim().length>10)}
+const LOGO=`<svg class="logo" viewBox="0 0 64 64" aria-label="Logo Mousson Habitat"><rect width="64" height="64" rx="14" fill="var(--ac)"/><path d="M12 31 32 13l20 18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 29v13h28V29" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M8 52q8-10 16 0t16 0 16 0" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>`;
+function nav(){$('lg').innerHTML=LOGO;const n=$('nav');n.textContent='';const l=['Accueil',...M.map((m,i)=>String(i+1)),'Fiches'];if(isP)l.push('Espace prof');
+ l.forEach((x,i)=>{const b=el('button',(i===P?'on ':'')+(i>0&&i<=M.length&&done(i-1)?'done':''),x);if(i>0&&i<=M.length)b.title=M[i-1].t;b.onclick=()=>{P=i;draw();scrollTo(0,0)};n.append(b)});
+ const d=M.filter((m,i)=>done(i)).length;$('pf').style.width=(d/M.length*100)+'%';$('pt').textContent=d+'/'+M.length+' missions'}
+function save(){try{localStorage.setItem('mh',JSON.stringify(S))}catch(e){}clearTimeout(tm);$('st')&&($('st').textContent='Enregistrement…');tm=setTimeout(async()=>{
+ if(!db||!uid){$('st')&&($('st').textContent='Enregistré sur cet appareil ✓');return}
+ try{await db.doc('reponses/'+uid).set({nom:S.nom,cl:S.cl,a:S.a,ts:Date.now()});$('st')&&($('st').textContent='Enregistré ✓')}
+ catch(e){$('st')&&($('st').textContent='Erreur d’enregistrement')}},800)}
+const IMP={};
+async function exp(){const txt=JSON.stringify({nom:S.nom,cl:S.cl,a:S.a});const fn='reponses-'+((S.nom||'eleve').trim().replace(/\W+/g,'-'))+'.json';
+ try{const d=await window.claude.use('downloads');if(d){await d.save({filename:fn,data:txt});return}}catch(e){}
+ svF(fn,txt);const t=el('textarea','','');t.value=txt;t.rows=6;$('pg').append(el('p','st','Copie ce texte et envoie-le à ton professeur (mail ou ENT) :'),t);t.select()}
+function draw(){nav();const p=$('pg');p.textContent='';const pg=el('div','page');p.append(pg);
+ if(P===M.length+1)return fiches(pg);if(isP&&P===M.length+2)return prof(pg);
+ if(P===0){pg.innerHTML=`<section class="hero">${LOGO}<div><span class="tag">1re Bac Pro MCV · Bloc 1</span><h1>Mousson Habitat</h1><p>Une agence immobilière à Pont-à-Mousson. 8 missions pour apprendre à conseiller et à vendre.</p></div></section><div class="ctx">${CTX}</div>`;
+  const f=el('div','card');f.innerHTML='<b>Ton prénom et ton nom</b>';const i1=el('input');i1.placeholder='Prénom et nom';i1.value=S.nom;i1.oninput=()=>{S.nom=i1.value;save()};
+  const i2=el('input');i2.placeholder='Classe (ex. 1re Vente)';i2.value=S.cl;i2.style.marginTop='6px';i2.oninput=()=>{S.cl=i2.value;save()};f.append(i1,i2);pg.append(f);
+  pg.append(el('h3','','Les 6 compétences évaluées'));const kg=el('div','kgrid');Object.entries(KS).forEach(([k,v])=>{const d=el('div');d.innerHTML=`<span class="kc ${k.toLowerCase()}">${k}</span>${v}`;kg.append(d)});pg.append(kg);
+  pg.append(el('h3','','Les 8 missions'));const mg=el('div','mgrid');
+  M.forEach((m,i)=>{const c=el('button','mcard'+(done(i)?' ok':''));c.innerHTML=`<span class="num">${i+1}</span><b>${m.t.replace(/^Mission \d+ – /,'')}</b><small>${m.A.length} activités${done(i)?' · terminée ✓':''}</small>`;c.onclick=()=>{P=i+1;draw();scrollTo(0,0)};mg.append(c)});pg.append(mg)}
+ else{const m=M[P-1],ks=[...new Set(m.A.map(a=>a.k))];
+  pg.innerHTML=`<div class="mh"><span class="num">${P}</span><div>${ks.map(k=>`<span class="kc ${k.toLowerCase()}">${k}</span>`).join('')}<h2>${m.t.replace(/^Mission \d+ – /,'')}</h2></div></div><div class="ctx">${m.ctx}</div><details class="res" open><summary>📘 Fiche ressource – à lire avant de répondre</summary>${R[m.id]}</details>`;
+  m.A.forEach((a,i)=>{const w=el('div','act'),h=el('h3','',`Activité ${i+1} · ${a.t} `),kc=el('span','kc '+a.k.toLowerCase(),a.k);kc.title=KS[a.k];h.append(kc);w.append(h);
+   a.q.forEach((q,j)=>{const key=m.id+i+j,d=el('div','q');d.append(el('b','',q));const t=el('textarea');t.value=S.a[key]||'';t.oninput=()=>{S.a[key]=t.value;save();nav()};d.append(t);w.append(d)});pg.append(w)})}
+ const ft=el('div','foot');const pv=el('button','btn g','← Précédent'),nx=el('button','btn','Suivant →');
+ pv.onclick=()=>{P=Math.max(0,P-1);draw();scrollTo(0,0)};nx.onclick=()=>{P=Math.min(M.length+1,P+1);draw();scrollTo(0,0)};
+ const s=el('span','st','');s.id='st';ft.append(P?pv:el('span'),s,P<=M.length?nx:el('span'));pg.append(ft);
+ if(P<=M.length){const ex=el('button','btn g','⬇ Télécharger mes réponses');ex.style.marginTop='12px';ex.onclick=exp;pg.append(ex)}}
+async function svF(n,t){try{const d=await window.claude.use('downloads');if(d){await d.save({filename:n,data:t});return}}catch(e){}try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t]));a.download=n;a.click()}catch(e){}}
+function stand(){try{Object.assign(IMP,JSON.parse(localStorage.getItem('mhI')||'{}'));const e=JSON.parse(localStorage.getItem('mhE')||'{}');Object.keys(e).forEach(u=>E[u]={k:Object.assign({},e[u].k),c:Object.assign({},e[u].c)})}catch(x){}isP=location.hash==='#prof';if(isP)P=M.length+2;draw()}
+function prof(pg){const paint=(e,v)=>{e.className=e.tagName==='SPAN'?'chip':'';if(v!==''&&v!=null)e.classList.add('l'+v)};
+ pg.innerHTML='<h2>Espace professeur</h2><p class="st">Évalue chaque compétence : <span class="chip l0">Très insuffisant</span><span class="chip l1">Insuffisant</span><span class="chip l2">Satisfaisant</span><span class="chip l3">Très satisfaisant</span></p>';
+ const fi=el('input');fi.type='file';fi.multiple=true;fi.accept='.json,.txt';
+ fi.onchange=async()=>{for(const f of fi.files){try{const v=JSON.parse(await f.text());IMP['f'+f.name.replace(/[^\w.-]/g,'_')]={nom:v.nom,cl:v.cl,a:v.a}}catch(e){}}try{localStorage.setItem('mhI',JSON.stringify(IMP))}catch(e){}draw()};
+ pg.append(el('p','st','Élèves hors connexion : importe ici leurs fichiers de réponses.'),fi);
+ const all=Object.assign({},live,IMP),ids=Object.keys(all).sort((a,b)=>(all[a].nom||'').localeCompare(all[b].nom||''));
+ if(!ids.length){pg.append(el('p','','Aucune réponse pour le moment.'));return}
+ const Kk=Object.keys(KS),lab=v=>v===''||v==null?'—':LV[v];
+ const tb=document.createElement('table'),hr=tb.insertRow();['Élève',...Kk].forEach(x=>{const h=document.createElement('th');h.textContent=x;hr.append(h)});const cells={};
+ ids.forEach(u=>{const r=all[u],ev=E[u]||(E[u]={k:{},c:{}}),row=tb.insertRow();row.insertCell().textContent=r.nom||'(sans nom)';cells[u]={};Kk.forEach(k=>{const c=row.insertCell();c.textContent=lab(ev.k[k]);paint(c,ev.k[k]);cells[u][k]=c})});
+ const w=el('div','sc');w.append(el('h3','','Vue d’ensemble de la classe'),tb);pg.append(w);
+ const cb=el('button','btn g','⬇ Exporter les notes (CSV)');cb.style.margin='10px 0';
+ cb.onclick=()=>{const rows=[['Nom','Classe',...Kk.map(k=>k+' '+KS[k])]];ids.forEach(u=>{const ev=E[u]||{k:{}};rows.push([all[u].nom||'',all[u].cl||'',...Kk.map(k=>ev.k[k]===''||ev.k[k]==null?'':LV[ev.k[k]])])});svF('notes-competences.csv','\ufeff'+rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(';')).join('\n'))};pg.append(cb);
+ ids.forEach(u=>{const r=all[u],A=r.a||{},ev=E[u];
+  const n=M.filter(m=>qs(m).every(x=>(A[x[0]]||'').trim().length>10)).length;
+  const d=document.createElement('details');d.className='stu';const sm=el('summary','',`${r.nom||'(sans nom)'} ${r.cl?'· '+r.cl:''} — ${n}/8 missions complètes `);const ch={};
+  Kk.forEach(k=>{const c=el('span','chip',k);ch[k]=c;sm.append(c)});d.append(sm);
+  Kk.forEach(k=>{paint(ch[k],ev.k[k]);const g=el('div','gr'),s=el('select');
+   [['','Compétence '+k+' – '+KS[k]+' : non évaluée'],...LV.map((x,v)=>[v,x])].forEach(([v,x])=>{const o=el('option','',x);o.value=v;s.append(o)});s.value=ev.k[k]??'';paint(s,s.value);
+   const c=el('textarea');c.placeholder='Commentaire '+k;c.rows=2;c.value=ev.c[k]||'';
+   const sv=()=>{ev.k[k]=s.value;ev.c[k]=c.value;paint(s,s.value);paint(ch[k],s.value);const t=cells[u][k];t.textContent=lab(s.value);paint(t,s.value);if(db)db.doc('evals/'+u).set({k:ev.k,c:ev.c});try{localStorage.setItem('mhE',JSON.stringify(E))}catch(e){}};s.onchange=sv;c.onblur=sv;g.append(s,c);d.append(g)});
+  M.forEach(m=>{d.append(el('h3','',m.t));qs(m).forEach(x=>{d.append(el('div','st',`[${x[2].k}] ${x[2].t} – ${x[1]}`));d.append(el('div','ans',A[x[0]]||'—'))})});
+  pg.append(d)})}
+const EX=`<h3>Compléments méthodes</h3><h4>Rédiger une annonce : AIDA</h4><ul><li><b>A</b>ttention : titre précis (bien, lieu, atout)</li><li><b>I</b>ntérêt : faits utiles</li><li><b>D</b>ésir : ce que le bien permet de vivre</li><li><b>A</b>ction : inviter à contacter ou à visiter</li></ul><h4>Classer les contacts</h4><p>Chaud : projet immédiat, financement prêt. Tiède : projet à 3 à 6 mois. Froid : simple curiosité. Rappelle d’abord les contacts chauds.</p><h4>Si tu ne connais pas la réponse</h4><p>N’invente jamais : « Je vérifie ce point et je vous rappelle avant 17 h. » Puis rappelle.</p><h4>Traiter une réclamation</h4><ol><li>Écouter sans se justifier</li><li>Reformuler et reconnaître le ressenti</li><li>Expliquer les faits (contrat, mandat)</li><li>Proposer une solution réaliste</li><li>Suivre et confirmer par écrit</li></ol><h4>Mini-glossaire</h4><ul><li><b>Mandat</b> : contrat par lequel le vendeur confie la vente à l’agence (simple, exclusif, semi-exclusif)</li><li><b>Compromis</b> : avant-contrat qui engage vendeur et acquéreur</li><li><b>Condition suspensive</b> : clause qui conditionne la vente (obtention du prêt)</li><li><b>Acte authentique</b> : acte de vente signé chez le notaire</li><li><b>DVF</b> : base publique des ventes réalisées</li><li><b>CRM</b> : outil de gestion de la relation client</li></ul><p><i>Les règles juridiques et les chiffres sont des repères : vérifie-les avec ton cours.</i></p>`;
+const FH=()=>`<h2>Fiches méthodes</h2>`+M.map(m=>`<h3>${m.t}</h3>${R[m.id]}`).join('')+EX;
+async function dlF(){const doc='<!doctype html><html lang="fr"><meta charset="utf-8"><title>Fiches méthodes – Mousson Habitat</title><style>body{font:15px/1.5 Georgia,serif;max-width:780px;margin:auto;padding:16px}h2,h3{color:#9c3d2e}</style><body>'+FH()+'</body></html>';
+ try{const d=await window.claude.use('downloads');if(d){await d.save({filename:'fiches-methodes-mousson-habitat.html',data:doc});return}}catch(e){}
+ svF('fiches-methodes-mousson-habitat.html',doc)}
+function fiches(pg){pg.innerHTML=FH();const b=el('button','btn','⬇ Télécharger les fiches méthodes');b.onclick=dlF;const w=el('p','st','');w.id='dlmsg';pg.prepend(b);pg.append(w)}
+async function init(){try{const l=JSON.parse(localStorage.getItem('mh')||'null');if(l&&l.a){S.a=l.a;S.nom=l.nom||'';S.cl=l.cl||''}}catch(e){}draw();
+ try{const cl=window.claude;const us=cl&&await cl.use('user');db=cl&&await cl.use('db');
+  if(!db){$('warn').innerHTML='<div class="warn">Mode sans connexion : tes réponses restent sur cet appareil. Clique sur « Télécharger mes réponses » en bas de page et envoie le fichier à ton professeur.</div>';stand();return}
+  uid=await us.id();isP=await us.isOwner();if(isP&&location.hash!=='#prof'&&false){}
+  try{const d=await db.doc('reponses/'+uid).get();const v=d&&(d.data?d.data():d);if(v&&v.a){S.a=Object.assign({},v.a);S.nom=v.nom||'';S.cl=v.cl||''}}catch(e){}
+  if(isP){db.collection('reponses').onSnapshot(s=>{live={};(s.docs||[]).forEach(x=>live[x.id]=JSON.parse(JSON.stringify(x.data())));if(P===M.length+2)draw()});
+   db.collection('evals').onSnapshot(s=>{(s.docs||[]).forEach(x=>{const v=x.data()||{};E[x.id]={k:Object.assign({},v.k),c:Object.assign({},v.c)}})});if(location.hash==='#prof')P=M.length+2}
+  draw()}catch(e){draw()}}
+init();
+</script></body></html>
